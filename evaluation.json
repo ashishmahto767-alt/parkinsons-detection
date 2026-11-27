@@ -1,0 +1,75 @@
+{
+  "dataset": {
+    "file": "data\\parkinsons.data",
+    "rows_after_duplicate_removal": 195,
+    "feature_count": 22,
+    "target_column": "status",
+    "group_column": "name"
+  },
+  "split": {
+    "method": "StratifiedGroupKFold",
+    "folds": 5,
+    "selected_fold": 1,
+    "train_rows": 158,
+    "test_rows": 37,
+    "train_subjects": 26,
+    "test_subjects": 6,
+    "overlapping_subjects": 0
+  },
+  "positive_class": "Parkinson's group in the selected dataset (status=1)",
+  "selection_rule": "Highest F1; ties use ROC-AUC, then accuracy.",
+  "best_model": "Support Vector Machine",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.7027027027027027,
+      "precision": 0.8571428571428571,
+      "recall": 0.7741935483870968,
+      "f1_score": 0.8135593220338984,
+      "roc_auc": 0.7150537634408604,
+      "confusion_matrix": [
+        [
+          2,
+          4
+        ],
+        [
+          7,
+          24
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.8648648648648649,
+      "precision": 0.8611111111111112,
+      "recall": 1.0,
+      "f1_score": 0.9253731343283582,
+      "roc_auc": 0.6182795698924731,
+      "confusion_matrix": [
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          31
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.8378378378378378,
+      "precision": 0.8378378378378378,
+      "recall": 1.0,
+      "f1_score": 0.9117647058823529,
+      "roc_auc": 0.8333333333333334,
+      "confusion_matrix": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          31
+        ]
+      ]
+    }
+  }
+}
