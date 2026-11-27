@@ -330,7 +330,7 @@ def about_page() -> None:
 
 
 def main() -> None:
-    st.sidebar.title("Navigation")
+    st.sidebar.title("Home")
     page = st.sidebar.radio(
         "Go to",
         ["Project overview", "Model evaluation", "Try a prediction", "About & limitations"],
