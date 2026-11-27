@@ -9,7 +9,7 @@ import pandas as pd
 import seaborn as sns
 import streamlit as st
 
-from src.preprocessing import (
+from preprocessing import (
     DATA_PATH,
     PROJECT_ROOT,
     extract_subject_ids,
