@@ -18,11 +18,13 @@ from preprocessing import (
 )
 
 
-MODEL_PATH = PROJECT_ROOT / "models" / "best_model.pkl"
-EVALUATION_PATH = PROJECT_ROOT / "models" / "evaluation.json"
-COMPARISON_PATH = PROJECT_ROOT / "models" / "model_comparison.csv"
-FEATURE_IMPORTANCE_PATH = (
-    PROJECT_ROOT / "models" / "random_forest_feature_importance.csv"
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parent
+
+MODEL_PATH = BASE_DIR / "best_model.pkl"
+EVALUATION_PATH = BASE_DIR / "evaluation.json"
+COMPARISON_PATH = BASE_DIR / "model_comparison.csv"
+FEATURE_IMPORTANCE_PATH = BASE_DIR / "random_forest_feature_importance.csv"
 )
 
 st.set_page_config(
