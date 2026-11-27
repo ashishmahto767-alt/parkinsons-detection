@@ -5,9 +5,8 @@ import re
 
 import pandas as pd
 
-
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_PATH = PROJECT_ROOT / "data" / "parkinsons.data"
+PROJECT_ROOT = Path(__file__).resolve().parent
+DATA_PATH = PROJECT_ROOT / "parkinsons.data"
 TARGET_COLUMN = "status"
 GROUP_COLUMN = "name"
 SUBJECT_PATTERN = re.compile(r"(?:^|_)(S\d+)(?:_|$)")
