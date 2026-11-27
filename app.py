@@ -25,7 +25,7 @@ MODEL_PATH = BASE_DIR / "best_model.pkl"
 EVALUATION_PATH = BASE_DIR / "evaluation.json"
 COMPARISON_PATH = BASE_DIR / "model_comparison.csv"
 FEATURE_IMPORTANCE_PATH = BASE_DIR / "random_forest_feature_importance.csv"
-)
+
 
 st.set_page_config(
     page_title="Parkinson's Voice Research Dashboard",
